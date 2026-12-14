@@ -1,9 +1,9 @@
 # Template file for 'umbriel'
 pkgname=noctalia-umbriel
-version=0.0.0+1626
-revision=2
+version=1.1.0
+revision=1
 archs="x86_64"
-_gitrev="bc10febde287a6430d6af9dd6bada478beeb0ae5"  # no tags yet
+_gitrev="612abd99c7713c36c07567bd1126533b5c75dc48"
 build_style=meson
 hostmakedepends="git pkg-config"
 makedepends="
@@ -30,7 +30,7 @@ makedepends="
 depends=""
 short_desc="Umbriel is a Wayland compositor designed for daily use"
 # jemalloc is optional but recommended on glibc: it returns freed memory to the OS promptly and bounds heap fragmentation in long-running sessions.
-configure_args="-Djemalloc=enabled"
+configure_args="-Djemalloc=enabled -Dinit=none"
 maintainer="askoth <askoth@gmail.com>"
 license="MIT"
 homepage="https://github.com/noctalia-dev/umbriel"
